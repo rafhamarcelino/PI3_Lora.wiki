@@ -97,6 +97,10 @@ Esta metodologia proporcionou uma abordagem sistemática e detalhada para o dese
 ## Resultados
 Os resultados gerais da implementação do protótipo mostraram que a comunicação entre o gateway e os dispositivos foi realizada com sucesso, garantindo uma integração eficiente com o TTN e o TagoIO. No entanto, foi identificado que os dados provenientes da estação meteorológica apresentavam discrepâncias significativas, especialmente nos valores de temperatura e umidade, quando comparados com as condições reais do local. Além disso, os sensores responsáveis pela medição da radiação solar e luminosidade não estavam funcionando corretamente, impossibilitando a obtenção desses dados.
 
+
+   ![Figura 5 - Dashboard](https://github.com/rafhamarcelino/PI3_LoRa_Rafhael/blob/main/Dashboard.png)  
+   (Fonte: Autor)
+
 ## Conclusão
 [Dificuldades encontradas]
 
