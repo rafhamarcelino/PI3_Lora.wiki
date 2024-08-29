@@ -37,7 +37,7 @@ Abaixo estão listados os materiais utilizados no projeto, assim como seus valor
 |  03  | Estação Metereológica Khomp | 1 | R$ 567,52 | 1 | R$ 567,52 |
 
 
-Figura 1 - Estação metereológica Khomp
+<div style="text-align: center;"> Figura 1 - Estação metereológica Khomp </div>
    ![Figura 1 - Configuração do End Device](https://github.com/rafhamarcelino/PI3_LoRa_Rafhael/blob/main/Estacao.png)  
    (Fonte: Autor)
 
