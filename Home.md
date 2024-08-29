@@ -13,9 +13,15 @@
 ## Materiais e Métodos
 
 ### Materiais
-[Descrever os materiais utilizados.]
 
-### Métodos
+Abaixo estão listados os materiais utilizados no projeto, assim como seus valores.
+
+| Item | Descrição | Unidade | Valor Unitário | Quantidade | Total |
+| ---- | ------------- | --- | ------------- | ------------- | ------------- |
+|  01  | ITG200 Khomp | 1 | R$ 1.077,54 | 1 | R$ 1.077,54 |
+|  02  | ITT 100 Khomp | 1 | R$ 267,61  | 1 | R$ 267,61 |
+|  03  | Estação Metereológica Khomp | 1 | R$ 567,52 | 1 | R$ 567,52 |
+
 ### Métodos
 
 A metodologia para o desenvolvimento e implementação da estação meteorológica com tecnologia LoRaWAN foi estruturada em várias etapas, abrangendo desde a configuração inicial até a análise dos dados finais. A seguir, detalha-se cada etapa do processo:
