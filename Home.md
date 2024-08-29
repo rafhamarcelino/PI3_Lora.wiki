@@ -16,7 +16,83 @@
 [Descrever os materiais utilizados.]
 
 ### Métodos
-[Descrever os métodos aplicados no trabalho.]
+### Métodos
+
+A metodologia para o desenvolvimento e implementação da estação meteorológica com tecnologia LoRaWAN foi estruturada em várias etapas, abrangendo desde a configuração inicial até a análise dos dados finais. A seguir, detalha-se cada etapa do processo:
+
+1. **Configuração Inicial**
+   
+   1.1. **Configuração do Gateway ITG 200**  
+   A primeira etapa envolveu a configuração do gateway ITG 200. Este gateway foi registrado na The Things Network (TTN), que serve como a infraestrutura de rede para comunicação LoRaWAN. A configuração inicial incluiu:
+   - **Registro do Gateway:** O gateway foi cadastrado no TTN com as credenciais apropriadas, garantindo que ele pudesse se conectar à rede e receber dados dos dispositivos de campo.
+   - **Ajustes de Parâmetros:** Foram configurados os parâmetros de rede e comunicação, como a frequência, para otimizar a conectividade e o alcance do gateway.
+   
+   ![Figura 1 - Configuração do Gateway ITG 200](path/to/your/image1.png)  
+   (Fonte: Autor)
+
+   1.2. **Configuração do End Device**  
+   Após a configuração do gateway, o End Device foi registrado e configurado no TTN. Esta etapa incluiu:
+   - **Registro do Dispositivo:** O End Device foi registrado na mesma rede LoRaWAN, com atenção especial ao DevEUI (Identificador Único do Dispositivo), garantindo que ele pudesse se comunicar efetivamente com o gateway.
+   - **Configuração de Parâmetros:** Foram ajustados os parâmetros de comunicação do End Device, incluindo a frequência e a potência, para assegurar a compatibilidade com o gateway.
+
+   ![Figura 2 - Configuração do End Device](path/to/your/image2.png)  
+   (Fonte: Autor)
+
+2. **Configuração da Estação Meteorológica**
+   
+   2.1. **Integração com o TTN**  
+   Com o gateway e o End Device configurados, a próxima etapa foi a integração da estação meteorológica com o TTN. Essa fase incluiu:
+   - **Configuração dos Sensores:** A estação meteorológica, equipada com sensores de temperatura, umidade, pressão atmosférica e radiação solar, foi configurada para enviar dados através da rede LoRaWAN.
+   - **Mapeamento de Dados:** Os dados coletados pelos sensores foram mapeados para assegurar que fossem transmitidos corretamente para o TTN, com as unidades e formatos apropriados.
+
+   ![Figura 3 - Integração com o TTN](path/to/your/image3.png)  
+   (Fonte: Autor)
+
+3. **Desenvolvimento de Código**
+   
+   3.1. **Codificação das Informações**  
+   Foi desenvolvido um código específico para processar e codificar as informações provenientes da estação meteorológica. Essa etapa envolveu:
+   - **Desenvolvimento do Código de Processamento:** O código foi elaborado para interpretar os dados dos sensores e formatá-los para transmissão via LoRaWAN. Foram implementadas rotinas para tratar a codificação de diferentes tipos de dados e gerenciar a integridade dos dados transmitidos.
+   - **Testes e Validação:** O código foi testado para assegurar que a codificação e a transmissão dos dados estavam corretas e confiáveis.
+
+   ![Figura 4 - Desenvolvimento de Código](path/to/your/image4.png)  
+   (Fonte: Autor)
+
+4. **Integração com TagoIO**
+   
+   4.1. **Integração TTN com TagoIO**  
+   A integração entre o TTN e o TagoIO foi realizada para permitir a visualização e análise dos dados. As etapas desta fase incluíram:
+   - **Configuração de Conexão:** Foi estabelecida a conexão entre o TTN e o TagoIO, permitindo que os dados coletados pela estação meteorológica fossem enviados para a plataforma de análise.
+   - **Desenvolvimento do Dashboard:** Um dashboard foi criado no TagoIO para visualizar os dados em tempo real. O dashboard foi configurado para exibir gráficos e tabelas com as medições de temperatura, umidade, pressão atmosférica e radiação solar.
+
+   ![Figura 5 - Integração TTN com TagoIO](path/to/your/image5.png)  
+   (Fonte: Autor)
+
+   4.2. **Configuração da Interface do TagoIO**  
+   - **Personalização da Interface:** A interface do TagoIO foi configurada para atender às necessidades específicas do projeto. Isso incluiu a personalização dos widgets do dashboard para melhor representar os dados coletados e facilitar a interpretação.
+   - **Testes de Usabilidade:** A interface foi testada para garantir que fosse intuitiva e eficiente na apresentação dos dados, permitindo fácil acesso e análise das informações.
+
+   ![Figura 6 - Configuração da Interface do TagoIO](path/to/your/image6.png)  
+   (Fonte: Autor)
+
+5. **Análise e Validação dos Resultados**
+   
+   5.1. **Análise dos Dados**  
+   Após a configuração e integração, os dados coletados foram analisados para verificar a precisão e a confiabilidade das medições. As atividades nesta fase incluíram:
+   - **Revisão de Dados:** Os dados recebidos foram revisados e comparados com padrões esperados para identificar quaisquer discrepâncias ou erros.
+   - **Ajustes e Correções:** Baseado na análise dos dados, ajustes foram feitos tanto no código quanto na configuração dos sensores para melhorar a precisão e a confiabilidade das medições.
+
+   ![Figura 7 - Análise dos Dados](path/to/your/image7.png)  
+   (Fonte: Autor)
+
+   5.2. **Avaliação Final**  
+   - **Testes de Longa Duração:** A estação foi montada em um telhado do campus para testes prolongados, verificando a performance do sistema em condições reais de operação.
+   - **Relatório de Resultados:** Foi elaborado um relatório detalhado com os resultados obtidos, incluindo gráficos e análises das medições, além de recomendações para futuras melhorias.
+
+   ![Figura 8 - Avaliação Final](path/to/your/image8.png)  
+   (Fonte: Autor)
+
+Esta metodologia proporcionou uma abordagem sistemática e detalhada para o desenvolvimento e a implementação de um sistema de monitoramento ambiental utilizando LoRaWAN, desde a configuração inicial até a análise final dos dados. A estruturação cuidadosa das etapas garantiu a funcionalidade e a confiabilidade do sistema, permitindo a coleta e análise precisa das condições ambientais.
 
 ## Resultados
 [Incluir e comentar sobre: Diagrama final do protótipo, descrição dos testes realizados, apresentação e análise dos resultados dos testes realizados, fotos, diagramas, tabelas comparativas.]
