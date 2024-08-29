@@ -36,6 +36,11 @@ Abaixo estão listados os materiais utilizados no projeto, assim como seus valor
 |  02  | ITT 100 Khomp | 1 | R$ 267,61  | 1 | R$ 267,61 |
 |  03  | Estação Metereológica Khomp | 1 | R$ 567,52 | 1 | R$ 567,52 |
 
+
+Figura 1 - Estação metereológica Khomp
+   ![Figura 1 - Configuração do End Device](https://github.com/rafhamarcelino/PI3_LoRa_Rafhael/blob/main/Estacao.png)  
+   (Fonte: Autor)
+
 ### Métodos
 
 A metodologia para o desenvolvimento e implementação da estação meteorológica com tecnologia LoRaWAN foi estruturada em várias etapas, abrangendo desde a configuração inicial até a análise dos dados finais. A seguir, detalha-se cada etapa do processo:
@@ -46,7 +51,7 @@ A metodologia para o desenvolvimento e implementação da estação meteorológi
    A primeira etapa envolveu a configuração do gateway ITG 200. Este gateway foi registrado na The Things Network (TTN), que serve como a infraestrutura de rede para comunicação LoRaWAN. A configuração inicial incluiu:
    - **Registro do Gateway:** O gateway foi cadastrado no TTN com as credenciais apropriadas, garantindo que ele pudesse se conectar à rede e receber dados dos dispositivos de campo.
    - **Ajustes de Parâmetros:** Foram configurados os parâmetros de rede e comunicação, como a frequência, para otimizar a conectividade e o alcance do gateway.
-   
+   Figura 2 - Configuração do Gateway ITG 200
    ![Figura 1 - Configuração do Gateway ITG 200](https://github.com/rafhamarcelino/PI3_LoRa_Rafhael/blob/main/TTN.png)  
    (Fonte: Autor)
 
