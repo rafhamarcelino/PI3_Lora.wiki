@@ -71,9 +71,6 @@ A metodologia para o desenvolvimento e implementação da estação meteorológi
    (Fonte: Autor)
 
 
-   ![Figura 4 - Saída do código no TTN](https://github.com/rafhamarcelino/PI3_LoRa_Rafhael/blob/main/Saida_TTN.png)
-   (Fonte: Autor)
-
 4. **Integração com TagoIO**
    
    4.1. **Integração TTN com TagoIO**  
@@ -81,15 +78,13 @@ A metodologia para o desenvolvimento e implementação da estação meteorológi
    - **Configuração de Conexão:** Foi estabelecida a conexão entre o TTN e o TagoIO, permitindo que os dados coletados pela estação meteorológica fossem enviados para a plataforma de análise.
    - **Desenvolvimento do Dashboard:** Um dashboard foi criado no TagoIO para visualizar os dados em tempo real. O dashboard foi configurado para exibir gráficos e tabelas com as medições de temperatura, umidade, pressão atmosférica e radiação solar.
 
-   ![Figura 5 - Integração TTN com TagoIO](path/to/your/image5.png)  
+   ![Figura 5 - Integração TTN com TagoIO](https://github.com/rafhamarcelino/PI3_LoRa_Rafhael/blob/main/Integra%C3%A7%C3%A3o_TagoIO.png)  
    (Fonte: Autor)
 
    4.2. **Configuração da Interface do TagoIO**  
    - **Personalização da Interface:** A interface do TagoIO foi configurada para atender às necessidades específicas do projeto. Isso incluiu a personalização dos widgets do dashboard para melhor representar os dados coletados e facilitar a interpretação.
    - **Testes de Usabilidade:** A interface foi testada para garantir que fosse intuitiva e eficiente na apresentação dos dados, permitindo fácil acesso e análise das informações.
 
-   ![Figura 6 - Configuração da Interface do TagoIO](path/to/your/image6.png)  
-   (Fonte: Autor)
 
 5. **Análise e Validação dos Resultados**
    
