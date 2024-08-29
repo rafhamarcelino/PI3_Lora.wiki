@@ -41,7 +41,7 @@ A metodologia para o desenvolvimento e implementação da estação meteorológi
    - **Registro do Gateway:** O gateway foi cadastrado no TTN com as credenciais apropriadas, garantindo que ele pudesse se conectar à rede e receber dados dos dispositivos de campo.
    - **Ajustes de Parâmetros:** Foram configurados os parâmetros de rede e comunicação, como a frequência, para otimizar a conectividade e o alcance do gateway.
    
-   ![Figura 1 - Configuração do Gateway ITG 200](<img src="Codigo.png">)  
+   ![Figura 1 - Configuração do Gateway ITG 200](https://github.com/rafhamarcelino/PI3_LoRa_Rafhael/blob/main/TTN.png)  
    (Fonte: Autor)
 
    1.2. **Configuração do End Device**  
