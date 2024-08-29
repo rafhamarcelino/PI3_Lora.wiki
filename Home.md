@@ -36,8 +36,6 @@ Abaixo estão listados os materiais utilizados no projeto, assim como seus valor
 |  02  | ITT 100 Khomp | 1 | R$ 267,61  | 1 | R$ 267,61 |
 |  03  | Estação Metereológica Khomp | 1 | R$ 567,52 | 1 | R$ 567,52 |
 
-
-<div style="text-align: center;"> Figura 1 - Estação metereológica Khomp </div>
    ![Figura 1 - Configuração do End Device](https://github.com/rafhamarcelino/PI3_LoRa_Rafhael/blob/main/Estacao.png)  
    (Fonte: Autor)
 
@@ -105,18 +103,41 @@ A metodologia para o desenvolvimento e implementação da estação meteorológi
 ## Resultados
 Os resultados gerais da implementação do protótipo mostraram que a comunicação entre o gateway e os dispositivos foi realizada com sucesso, garantindo uma integração eficiente com o TTN e o TagoIO. No entanto, foi identificado que os dados provenientes da estação meteorológica apresentavam discrepâncias significativas, especialmente nos valores de temperatura e umidade, quando comparados com as condições reais do local. Além disso, os sensores responsáveis pela medição da radiação solar e luminosidade não estavam funcionando corretamente, impossibilitando a obtenção desses dados.
 
-
    ![Figura 5 - Dashboard](https://github.com/rafhamarcelino/PI3_LoRa_Rafhael/blob/main/Dashboard2.png)  
    (Fonte: Autor)
 
 ## Conclusão
-[Dificuldades encontradas]
 
-[Apresente as dificuldades encontradas ao longo do desenvolvimento do seu trabalho.]
+O projeto conseguiu estabelecer comunicação entre os componentes do sistema e integrar com várias plataformas, garantindo que os dados fossem enviados corretamente. No entanto, foram identificados problemas com a precisão dos dados de temperatura e umidade, e falhas nos sensores de radiação solar e luminosidade. Esses problemas apontam para a necessidade de uma revisão e ajuste mais detalhado dos sensores para assegurar a precisão das medições. 
 
 ## Sugestões para trabalhos futuros
-[Apresente suas sugestões de trabalhos futuros.]
+
+
+1. **Desempenho em Diferentes Ambientes**  
+   Avaliar a eficácia do LoRaWAN em diversas condições ambientais para determinar variações na cobertura e na qualidade do sinal.
+
+2. **Impacto de Interferências**  
+   Investigar como diferentes fontes de interferência afetam o desempenho da comunicação LoRaWAN e desenvolver estratégias para mitigar esses efeitos.
+
+3. **Otimização de Códigos para Filtragem de Dados**  
+   Desenvolver e testar métodos para otimizar o processamento e a filtragem de dados transmitidos pelos sensores, focando na eliminação de dados incorretos ou corrompidos para melhorar a precisão das informações coletadas.
 
 ## Referências
-[Inserir todas as referências utilizadas. Sugere-se o uso do site referenciabibliografica.net para a geração das referências. Veja o exemplo abaixo.]
+
+ADELANADO, Francisco J.; DÍAZ, Juan; MONTES, Jorge; LÓPEZ, Fernando; MARTÍNEZ, David; JIMENEZ, Pedro; AGUADO, Antonio. *Low Power Wide Area Networks: The LoRaWAN™ Protocol*. Journal of Communications and Networks, v. 19, n. 6, p. 605-620, 2017.
+
+AUGUSTIN, Jean-Louis; IOVANIS, Yiannis; SÁNCHEZ, Pedro; VITELLI, Andrea. *The IoT and Smart Cities: Emerging Technologies and Applications*. Sensors, v. 16, n. 12, p. 2145, 2016.
+
+LI, Wei; LIU, Bo; LI, Qi; WANG, Jianqiang. *Energy-Efficient Wi-Fi for the Internet of Things*. IEEE Communications Magazine, v. 56, n. 10, p. 58-64, 2018.
+
+PERKINS, Charles; PARK, Su-Yong; KIM, Jae-Hong. *Zigbee Technology for IoT Applications*. IEEE Internet of Things Journal, v. 3, n. 5, p. 754-765, 2016.
+
+RAZA, Usman; WALLER, Steven; WANG, Zhiwei. *NB-IoT for Industrial IoT*. IEEE Transactions on Industrial Informatics, v. 13, n. 3, p. 1227-1235, 2017.
+
+SILVA NETO, Osvaldo da. *Sistema de Monitoramento Microclimático Para o Setor do Agronegócio Utilizando Tecnologia LoRaWAN*. Instituto Federal de Santa Catarina, São José - SC, 2022.
+
+WANG, Li; LU, Zhongjie; DING, Shibin; HE, Cheng; YANG, Jian. *Smart City Applications Based on LoRaWAN*. IEEE Access, v. 7, p. 143927-143936, 2019.
+
+WERNER, Thiago. *Uso da tecnologia LoRaWAN para o monitoramento de dados ambientais*. Instituto Federal de Santa Catarina, São José - SC, 09 de julho de 2018.
+
 
