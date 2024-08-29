@@ -95,7 +95,7 @@ A metodologia para o desenvolvimento e implementação da estação meteorológi
 Esta metodologia proporcionou uma abordagem sistemática e detalhada para o desenvolvimento e a implementação de um sistema de monitoramento ambiental utilizando LoRaWAN, desde a configuração inicial até a análise final dos dados. A estruturação cuidadosa das etapas garantiu a funcionalidade e a confiabilidade do sistema, permitindo a coleta e análise precisa das condições ambientais.
 
 ## Resultados
-[Incluir e comentar sobre: Diagrama final do protótipo, descrição dos testes realizados, apresentação e análise dos resultados dos testes realizados, fotos, diagramas, tabelas comparativas.]
+Os resultados gerais da implementação do protótipo mostraram que a comunicação entre o gateway e os dispositivos foi realizada com sucesso, garantindo uma integração eficiente com o TTN e o TagoIO. No entanto, foi identificado que os dados provenientes da estação meteorológica apresentavam discrepâncias significativas, especialmente nos valores de temperatura e umidade, quando comparados com as condições reais do local. Além disso, os sensores responsáveis pela medição da radiação solar e luminosidade não estavam funcionando corretamente, impossibilitando a obtenção desses dados.
 
 ## Conclusão
 [Dificuldades encontradas]
