@@ -49,18 +49,16 @@ A metodologia para o desenvolvimento e implementação da estação meteorológi
    - **Registro do Dispositivo:** O End Device foi registrado na mesma rede LoRaWAN, com atenção especial ao DevEUI (Identificador Único do Dispositivo), garantindo que ele pudesse se comunicar efetivamente com o gateway.
    - **Configuração de Parâmetros:** Foram ajustados os parâmetros de comunicação do End Device, incluindo a frequência e a potência, para assegurar a compatibilidade com o gateway.
 
-   ![Figura 2 - Configuração do End Device](path/to/your/image2.png)  
+   ![Figura 2 - Configuração do End Device](https://github.com/rafhamarcelino/PI3_LoRa_Rafhael/blob/main/End_Device.png)  
    (Fonte: Autor)
 
 2. **Configuração da Estação Meteorológica**
    
    2.1. **Integração com o TTN**  
    Com o gateway e o End Device configurados, a próxima etapa foi a integração da estação meteorológica com o TTN. Essa fase incluiu:
-   - **Configuração dos Sensores:** A estação meteorológica, equipada com sensores de temperatura, umidade, pressão atmosférica e radiação solar, foi configurada para enviar dados através da rede LoRaWAN.
+   - **Configuração dos Sensores:** A estação meteorológica, equipada com sensores, foi configurada para enviar dados através da rede LoRaWAN.
    - **Mapeamento de Dados:** Os dados coletados pelos sensores foram mapeados para assegurar que fossem transmitidos corretamente para o TTN, com as unidades e formatos apropriados.
 
-   ![Figura 3 - Integração com o TTN](path/to/your/image3.png)  
-   (Fonte: Autor)
 
 3. **Desenvolvimento de Código**
    
@@ -69,7 +67,10 @@ A metodologia para o desenvolvimento e implementação da estação meteorológi
    - **Desenvolvimento do Código de Processamento:** O código foi elaborado para interpretar os dados dos sensores e formatá-los para transmissão via LoRaWAN. Foram implementadas rotinas para tratar a codificação de diferentes tipos de dados e gerenciar a integridade dos dados transmitidos.
    - **Testes e Validação:** O código foi testado para assegurar que a codificação e a transmissão dos dados estavam corretas e confiáveis.
 
-   ![Figura 4 - Desenvolvimento de Código](path/to/your/image4.png)  
+   ![Figura 3 - Desenvolvimento de Código](https://github.com/rafhamarcelino/PI3_LoRa_Rafhael/blob/main/Codigo.png) 
+   (Fonte: Autor)
+
+   ![Figura 4 - Saída do código no TTN](   ![Figura 3 - Desenvolvimento de Código](https://github.com/rafhamarcelino/PI3_LoRa_Rafhael/blob/main/Saida_TTN.png)
    (Fonte: Autor)
 
 4. **Integração com TagoIO**
