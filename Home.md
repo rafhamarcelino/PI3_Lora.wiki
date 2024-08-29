@@ -5,9 +5,9 @@
 
 ## Revisão da literatura
 
-Nos últimos anos, a Internet das Coisas (IoT) tem promovido mudanças significativas na maneira como interagimos com o ambiente ao nosso redor. Essa tecnologia possibilita a conexão de dispositivos em redes inteligentes, facilitando o monitoramento e o controle em tempo real de uma variedade de aplicações. Essa transformação digital tem se manifestado em diversas áreas, como na agricultura de precisão, nas cidades inteligentes e no monitoramento ambiental, onde a coleta e análise de dados em tempo real são essenciais para decisões informadas.
+\tNos últimos anos, a Internet das Coisas (IoT) tem promovido mudanças significativas na maneira como interagimos com o ambiente ao nosso redor. Essa tecnologia possibilita a conexão de dispositivos em redes inteligentes, facilitando o monitoramento e o controle em tempo real de uma variedade de aplicações. Essa transformação digital tem se manifestado em diversas áreas, como na agricultura de precisão, nas cidades inteligentes e no monitoramento ambiental, onde a coleta e análise de dados em tempo real são essenciais para decisões informadas.
 
-Dentro desse contexto, destaca-se a tecnologia **LoRaWAN (Long Range Wide Area Network)**, um protocolo de comunicação que permite a transmissão de dados a longas distâncias com baixo consumo de energia. O LoRaWAN opera em bandas de frequência não licenciadas, o que reduz os custos operacionais e amplia sua acessibilidade para uma gama variada de aplicações. Essa característica é particularmente benéfica em áreas rurais e remotas, onde outras tecnologias, como Wi-Fi ou LTE, podem apresentar limitações na cobertura (Centenaro et al., 2016).
+\tDentro desse contexto, destaca-se a tecnologia **LoRaWAN (Long Range Wide Area Network)**, um protocolo de comunicação que permite a transmissão de dados a longas distâncias com baixo consumo de energia. O LoRaWAN opera em bandas de frequência não licenciadas, o que reduz os custos operacionais e amplia sua acessibilidade para uma gama variada de aplicações. Essa característica é particularmente benéfica em áreas rurais e remotas, onde outras tecnologias, como Wi-Fi ou LTE, podem apresentar limitações na cobertura (Centenaro et al., 2016).
 
 
 ## Materiais e Métodos
