@@ -4,7 +4,9 @@
 [Apresentar o tema do trabalho.]
 
 ## Revisão da literatura
-[Deve-se citar trabalhos relacionados ao seu problema ou da área que estão mais próximos (para casos específicos); o que estiver mais próximo do seu trabalho. Os trabalhos são citados para destacar o que já foi feito de importante e resultados obtidos sobre o problema em questão. São trabalhos que complementam ou que são utilizados para fins de comparação. Citar sempre a referência completa se estiver relacionado diretamente com o trabalho, explicar o objetivo e detalhes gerais enfatizando as diferenças com o seu trabalho. Indicar os resultados que serão utilizados para comparação com o seu trabalho. Destacar os pontos positivos e negativos do trabalho. Citam-se os negativos porque no seu trabalho seriam positivos.]
+Nos últimos anos, a Internet das Coisas (IoT) tem mudado a maneira como interagimos com o ambiente ao nosso redor, promovendo a conexão de dispositivos em redes inteligentes que permitem o monitoramento e controle em tempo real de diversas aplicações. Essa transformação digital tem avançado em áreas como agricultura de precisão, cidades inteligentes e monitoramento ambiental, onde a coleta e análise de dados em tempo real são cruciais para a tomada de decisões informadas.
+Uma das tecnologias que mais se destacam nesse cenário é o LoRaWAN (Long Range Wide Area Network), um protocolo de comunicação que permite a transmissão de dados a longas distâncias com baixo consumo de energia. O LoRaWAN opera em bandas de frequência não licenciadas, o que reduz os custos operacionais e torna essa tecnologia acessível para uma ampla gama de aplicações, especialmente em áreas rurais e remotas onde a cobertura de outras tecnologias, como Wi-Fi ou LTE, pode ser limitada (Centenaro et al., 2016).
+
 
 ## Materiais e Métodos
 
