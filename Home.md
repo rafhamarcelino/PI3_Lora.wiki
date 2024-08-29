@@ -70,7 +70,8 @@ A metodologia para o desenvolvimento e implementação da estação meteorológi
    ![Figura 3 - Desenvolvimento de Código](https://github.com/rafhamarcelino/PI3_LoRa_Rafhael/blob/main/Codigo.png) 
    (Fonte: Autor)
 
-   ![Figura 4 - Saída do código no TTN](   ![Figura 3 - Desenvolvimento de Código](https://github.com/rafhamarcelino/PI3_LoRa_Rafhael/blob/main/Saida_TTN.png)
+
+   ![Figura 4 - Saída do código no TTN](https://github.com/rafhamarcelino/PI3_LoRa_Rafhael/blob/main/Saida_TTN.png)
    (Fonte: Autor)
 
 4. **Integração com TagoIO**
