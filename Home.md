@@ -101,14 +101,17 @@ A metodologia para o desenvolvimento e implementação da estação meteorológi
    Após a configuração e integração, os dados coletados foram analisados para verificar a precisão e a confiabilidade das medições.
 
 ## Resultados
-Os resultados gerais da implementação do protótipo mostraram que a comunicação entre o gateway e os dispositivos foi realizada com sucesso, garantindo uma integração eficiente com o TTN e o TagoIO. No entanto, foi identificado que os dados provenientes da estação meteorológica apresentavam discrepâncias significativas, especialmente nos valores de temperatura e umidade, quando comparados com as condições reais do local. Além disso, os sensores responsáveis pela medição da radiação solar e luminosidade não estavam funcionando corretamente, impossibilitando a obtenção desses dados.
+<p style="text-align: justify;">
+&emsp;Os resultados gerais da implementação do protótipo mostraram que a comunicação entre o gateway e os dispositivos foi realizada com sucesso, garantindo uma integração eficiente com o TTN e o TagoIO. No entanto, foi identificado que os dados provenientes da estação meteorológica apresentavam discrepâncias significativas, especialmente nos valores de temperatura e umidade, quando comparados com as condições reais do local. Além disso, os sensores responsáveis pela medição da radiação solar e luminosidade não estavam funcionando corretamente, impossibilitando a obtenção desses dados.
+<p>
 
    ![Figura 5 - Dashboard](https://github.com/rafhamarcelino/PI3_LoRa_Rafhael/blob/main/Dashboard2.png)  
    (Fonte: Autor)
 
 ## Conclusão
-
-O projeto conseguiu estabelecer comunicação entre os componentes do sistema e integrar com várias plataformas, garantindo que os dados fossem enviados corretamente. No entanto, foram identificados problemas com a precisão dos dados de temperatura e umidade, e falhas nos sensores de radiação solar e luminosidade. Esses problemas apontam para a necessidade de uma revisão e ajuste mais detalhado dos sensores para assegurar a precisão das medições. 
+<p style="text-align: justify;">
+&emsp;O projeto conseguiu estabelecer comunicação entre os componentes do sistema e integrar com várias plataformas, garantindo que os dados fossem enviados corretamente. No entanto, foram identificados problemas com a precisão dos dados de temperatura e umidade, e falhas nos sensores de radiação solar e luminosidade. Esses problemas apontam para a necessidade de uma revisão e ajuste mais detalhado dos sensores para assegurar a precisão das medições.
+<p>
 
 ## Sugestões para trabalhos futuros
 
